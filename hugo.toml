@@ -1,0 +1,8 @@
+baseURL="https://resep-ramadan-harian.netlify.app/"
+title="Resep Ramadan Harian — Menu Sahur & Buka Puasa Ramadan"
+languageCode="id-id"
+[params]
+description="Resep Ramadan harian 30 hari: sahur, takjil, buka, dan camilan tarawih."
+accent="#c2410c"
+[markup.goldmark.renderer]
+unsafe=true
