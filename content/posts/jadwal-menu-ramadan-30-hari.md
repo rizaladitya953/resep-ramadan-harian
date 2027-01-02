@@ -60,6 +60,8 @@ Bila ada anggota keluarga yang berpuasa pertama kali, anak, atau lansia, buat po
 
 Dinginkan sisa makanan maksimal dua jam setelah matang, simpan dalam wadah tertutup di kulkas, dan habiskan dalam satu sampai dua hari. Makanan bersantan dan berkuah harus dipanaskan sampai mendidih sekali lagi sebelum dimakan. Jangan mencampur sisa di piring makan dengan stok bersih di panci. Untuk stok sahur, labeli wadah dengan nama menu dan tanggal agar tidak tertukar.
 
+Setelah Ramadan selesai, jadwal menu bisa dilanjutkan dengan ide dari [ide menu harian setelah Ramadan](https://mymondayrecipe.web.app/) agar dapur tetap punya rotasi baru.
+
 ## Pertanyaan yang sering ditanyakan
 
 **Bolehkah menu ini dibuat malam sebelumnya?** Boleh, bahkan dianjurkan untuk sahur. Simpan di kulkas dan hangatkan sekali dengan api kecil sampai panas merata.
